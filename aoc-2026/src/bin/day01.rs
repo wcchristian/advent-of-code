@@ -26,8 +26,8 @@ fn part1(data: &str) -> i64 {
     // sort largest to smallest
     sorted.sort_by_key(|&(_, count)| Reverse(count));
 
-    //get the top 3
-    return sorted
+    //get the first 3 and multiply them
+    sorted
         .iter()
         .take(3)
         .map(|(num, _count)| num)
@@ -39,11 +39,11 @@ fn part2(data: &str) -> i64 {
 
     let mut sorted: Vec<(i64, usize)> = counts.into_iter().collect();
 
-    // sort largest to smallest
+    // sort smallest to largest
     sorted.sort_by_key(|&(_, count)| count);
 
-    //get the top 3
-    return sorted
+    //get the first 3 and multiply them
+    sorted
         .iter()
         .take(3)
         .map(|(num, _count)| num)
@@ -60,5 +60,5 @@ fn get_count_map(data: &str) -> HashMap<i64, usize> {
         }
     }
 
-    return counts
+    counts
 }

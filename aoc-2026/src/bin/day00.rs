@@ -22,5 +22,5 @@ fn part1(data: &str) -> i64 {
 
 fn part2(data: &str) -> i64 {
     // Parse lines and solve Part 2
-    0
+    data.lines().count() as i64
 }
