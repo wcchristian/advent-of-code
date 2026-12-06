@@ -73,7 +73,7 @@ fn count_squares(x: &usize, y: &usize, grid: &Vec<Vec<char>>) -> i64 {
     square_count
 }
 
-fn count_rotated_squares(x: &usize, y: &usize, grid: &Vec<Vec<char>>) -> i64 {
+fn count_rotated_squares(x: &usize, y: &usize, grid: &Vec<Vec<char>>) -> usize {
     let mut square_count = 0;
 
     for (y1, row) in grid.iter().enumerate().skip(*y) {
